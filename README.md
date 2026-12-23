@@ -32,6 +32,16 @@ Fast iteration on short clips. Credit-based top-ups.
 ### 4. Kling (standalone)
 Excellent human motion. Regional availability varies.
 
+### 5. MartLLM
+Hosted API and MCP server, USD card billing.
+
+- **Models:** 614 video endpoints across ByteDance (Seedance), Kling, Wan, MiniMax, Vidu and others, plus 396 image and 65 speech models
+- **Billing:** prepaid credit from $5, no subscription. Every call returns a quote with its maximum price first and `max_cost` refuses a call over a ceiling
+- **Price:** per second of output, by resolution, shown in the quote before the call
+- **Payment:** card
+- **Why it stands out:** the quote/ceiling pair is real spend control for a burst, so a batch of clips cannot run away; media links expire (video ~3 h), so finished files must be downloaded
+- **Link:** https://martllm.com/docs/mcp
+
 ---
 
 ## Comparison
@@ -42,6 +52,7 @@ Excellent human motion. Regional availability varies.
 | Runway | No | Subscription | Own model | Limited |
 | Pika | No | Credits | Own model | Limited |
 | Kling (standalone) | Partial | Subscription | Own model | Limited |
+| MartLLM | Not documented | Prepaid credit, per-call quote with ceiling | 614 endpoints | No |
 
 ---
 
