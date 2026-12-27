@@ -32,6 +32,13 @@ Fast iteration on short clips. Credit-based top-ups.
 ### 4. Kling (standalone)
 Excellent human motion. Regional availability varies.
 
+### 5. [LobbyClip](https://www.lobbyclip.com/)
+Two-photo AI duo scenes for friends, couples and pets; 1–15-second MP4 output at 480p or 720p.
+- **Billing:** One-time video purchases from US$4.99 (480p) or US$8.99 (720p), plus prepaid packs; no subscription.
+- **Models:** Model names are not specified in the official product summary; no public API.
+- **Regional notes:** Chinese UI available; payment methods and regional reach are not independently verified here.
+- **Preview/trial:** Free photo-layout preview; one conditional lifetime 3-second 480p trial for eligible Google accounts, during daily trial hours.
+
 ---
 
 ## Comparison
