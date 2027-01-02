@@ -42,6 +42,7 @@ Excellent human motion. Regional availability varies.
 | Runway | No | Subscription | Own model | Limited |
 | Pika | No | Credits | Own model | Limited |
 | Kling (standalone) | Partial | Subscription | Own model | Limited |
+| [GenPlenty](https://genplenty.com/) | Unverified | Subscription with shared image and video credits | Wan 3.0, Seedance 2.5, Kling 3.0, MiniMax H3 Max | No guaranteed free tier |
 
 ---
 
